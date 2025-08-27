@@ -1,4 +1,4 @@
-# Anyone-Can-Be-A-Computer-Engineer-
+# Anyone-Can-Be-A-Tech-Engineer-
 The Anti-Gatekeeper Manifesto: Anyone Can Be a Tech Engineer
 We are told that technology is a world of wizards and prodigies. That the ability to build and create with code is a gift bestowed upon a rare few—the brilliant, the privileged, the mathematically inclined. This is a myth. This is the great lie of the tech industry.
 We reject this lie.
